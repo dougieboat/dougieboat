@@ -10,10 +10,7 @@
 
 ## About me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dougieboat/dougieboat/main/Assets/GIF-dark.gif"/>
-  <img align="right" src="Assets/GIF.gif" width="340" alt="Animated illustration of an analyst working with dashboards"/>
-</picture>
+<img align="right" src="Assets/avatar.svg" width="340" alt="Animated avatar of Douglas: he rises from an indigo shadow, waves, and opens a briefcase that becomes a dashboard"/>
 
 I am a Data Analyst who turns messy data into clear, decision-ready insight. I work across **Excel, Google Sheets, Power BI, SQL** and **Python**, and I design reports in **Figma** and **PowerPoint** before I build them.
 
