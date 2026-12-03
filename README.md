@@ -1,120 +1,151 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=A2AEEB&height=70&section=header"/>
- 
-<div align="center">
-
-# Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm [Douglas Boateng](https://www.linkedin.com/in/douglasboateng/)
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:A2AEEB&height=170&section=header&text=Douglas%20Boateng&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence%20%C2%B7%20Machine%20Learning&descAlignY=58&descSize=18" alt="Douglas Boateng, Data Analyst"/>
 
 <div align="center">
-  <img src="https://github.com/dougieboat/dougieboat/blob/d31e683deee33dc66cab4c56b66aeff5c05f2860/GIF.gif" width="1000" height="300"/>
+
+<a href="https://www.linkedin.com/in/douglasboateng"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:dougieboat@gmail.com"><img src="https://img.shields.io/badge/Email-5B6EE1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://x.com/realhomebody"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+
 </div>
-  
-  
-Data Analyst skilled in **Excel, Google Sheets, Power BI, Figma, PowerPoint, SQL**, and **Python**, with a focus on turning messy data into clear, decision-ready insights through strong **data cleaning, modeling, analysis, and storytelling**.
-  
-**Core strengths include:**
-  
-* Collecting, merging, and reconciling data from multiple sources (databases, web connections, flat files)
-* Cleaning, validating, and transforming datasets (Power Query, spreadsheets, SQL, Python)
-* Designing and managing data models (star schemas, relationships, fact/dimension tables)
-* Building interactive dashboards and reports (Power BI/Tableau) with thoughtful **UI/UX wireframing** (Figma/PowerPoint)
-* Writing strong SQL for querying, joins, aggregations, and performance-friendly reporting datasets
-* Creating analysis workflows in Python for EDA, visualization, and predictive modeling
-* Communicating insights clearly through reports, presentations, and stakeholder-ready recommendations
-* Versioning and sharing analytics work via **GitHub** for collaboration and reproducibility
-  
------------------------------
 
-## 🌐 Socials
+## About me
 
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/douglasboateng" target="_blank" rel="noreferrer">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="40" height="45" />
-  </a>
-  
-   <!-- Email -->
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dougieboat@gmail.com" target="_blank" rel="noreferrer">
-    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" width="45" height="45"/>
-  </a>
-  </a>
-  
-  <a href="https://x.com/realhomebody">
-    <img src="https://img.shields.io/badge/-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Badge" width="47" height="45" />
-  </a>
-</div>
-  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dougieboat/dougieboat/main/Assets/GIF-dark.gif"/>
+  <img align="right" src="Assets/GIF.gif" width="340" alt="Animated illustration of an analyst working with dashboards"/>
+</picture>
 
-  
------------------------------
-## Tools :man_technologist:
+I am a Data Analyst who turns messy data into clear, decision-ready insight. I work across **Excel, Google Sheets, Power BI, SQL** and **Python**, and I design reports in **Figma** and **PowerPoint** before I build them.
 
-* SQL (PostgreSQL, MySQL)
-* Microsoft Excel
-* Google Sheets
-* Power BI
-* Python (Numpy, Pandas, Matplotlib, Seaborn, Scikit-learn)
-* Figma
-* Microsoft PowerPoint
-* GitHub
+**What I do**
 
-<div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original-wordmark.svg" title="PostgreSQL" alt="PostgreSQL" width="50" height="50"/>&nbsp;
-  <img src="Assets/excel-logo.png" title="Excel" alt="Excel" width="50" height="50"/>&nbsp;
-  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968557.png" alt="Google Sheets" width="50" height="50"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" title="Power BI" alt="Power BI" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="50" height="50"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-original-wordmark.svg" title="NumPy" alt="NumPy" width="90" height="60"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original-wordmark.svg" title="Pandas" alt="Pandas" width="50" height="50"/>&nbsp;
-  <img src="https://matplotlib.org/3.1.1/_static/logo2_compressed.svg" title="Matplotlib" alt="Matplotlib" width="120" height="90"/>&nbsp;
-  <img src="https://seaborn.pydata.org/_images/logo-tall-lightbg.svg" title="Seaborn" alt="Seaborn" width="50" height="50"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" title="Scikit-learn" alt="Scikit-learn" width="90" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="50" height="50"/>&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Microsoft_Office_PowerPoint_%282025%E2%80%93present%29.svg" title="PowerPoint" alt="PowerPoint" width="50" height="50"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" title="GitHub" alt="GitHub" width="50" height="50"/>&nbsp;
-</div>
-  
+- Collect, merge and reconcile data from databases, web sources and flat files
+- Clean, validate and model data (Power Query, SQL, pandas; star schemas)
+- Build interactive Power BI and Excel dashboards with wireframed UI/UX
+- Build and deploy machine learning models as Streamlit apps
+- Turn the numbers into reports, decks and recommendations stakeholders can act on
 
-  
--------------------------------------- 
-## Featured Projects
-  
-| Project | Tools | Description |
-|---|---|---|
-| **[Product Performance Analysis (MVP) - Campaigns](https://github.com/dougieboat/Product-Performance-Analysis)** | <ul><li>Google Sheets</li><li>Power BI (Power Query, DAX)</li><li>Figma</li></ul> | An MVP Power BI report evaluating how the **Campaigns** product is performing across **revenue, entries, clients, and campaigns**. Includes participation funnel metrics (**valid vs invalid entries**, **wins/win rate**), reward operations (**disbursed vs pending**), and demographics coverage (regional distribution + gender where collected). Built using **confidential internal company data** (no dataset link). |
-| **[Auto Insurance Claim Prediction](https://github.com/dougieboat/Auto-Insurance-Claim-Predictor)** | <ul><li>Python (NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn)</li><li>Jupyter Notebook</li><li>Streamlit</li><li>Power BI</li></ul> | This project focused on developing predictive analytics to identify customers likely to submit a claim within the first three months, uncover customer insights, and propose strategies to boost profitability and efficiency. |
-| **[South American Celebrities](https://github.com/dougieboat/South-American-Celebrities)** | <ul><li>MySQL</li><li>Power BI</li></ul> | An in-depth analytical report on South American celebrities, focusing on singers and actors. Developed using a custom SQL database and visualized in Power BI to uncover insights on net worth, demographics, career success, and social impact.<br><br><b>Activities include:</b><ul><li>SQL DDL & DML scripting, querying, joins, and aggregations</li><li>Relational database design</li><li>Data modeling with fact and dimension tables</li><li>Data transformation and extraction</li><li>Power BI reporting and dashboard creation</li><li>Data storytelling and insight presentation</li></ul> |
-  
---------------------------------------
-## GitHub Stats
-  
-<div align="center">
+<br clear="right"/>
+
+## Featured projects
+
 <table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Nirzak/streak-stats">
-        <img src="https://nirzak-streak-stats.vercel.app/?user=dougieboat&theme=transparent&hide_border=false" alt="GitHub Streak" width="100%" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/anuraghazra/github-readme-stats">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dougieboat&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" width="100%" />
-      </a>
-    </td>
-  </tr>
+<tr>
+<td width="44%" valign="top">
+<a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="Assets/featured/moto-insurance.png" alt="Moto Insurance Claim Predictor app: portfolio forecast metrics and charts"/></a>
+</td>
+<td width="56%" valign="top">
+
+### Moto Insurance Claim Predictor
+
+Predicts which vehicle insurance customers will claim within three months and forecasts claim volumes for staff and cash planning. End-to-end: cleaning, group-aware validation, calibrated gradient boosting, and a deployed app.
+
+- **ROC-AUC 0.83** on policies the model never saw
+- The riskiest **30%** of scores hold **75%** of claims
+- Forecast **311** claims against **291** actual
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[**Live app**](https://moto-insurance-claim-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Moto-Insurance-Claim-Predictor) · [Report (PDF)](https://github.com/dougieboat/Moto-Insurance-Claim-Predictor/blob/main/docs/AutoInland_Claims_Prediction_Report.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
+<img src="Assets/featured/reconciliation-workbench.png" alt="Reconciliation Workbench: obligations, requests and payments flowing into a matching engine"/>
+</td>
+<td width="56%" valign="top">
+
+### Reconciliation Workbench
+
+A reconciliation app that matches expected obligations to confirmed payments across two to five datasets. It brings sources in through connectors, applies evidence rules, routes unmatched items to an exceptions queue, and keeps full lineage with audit-ready exports.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+![Private repository](https://img.shields.io/badge/Private_repository-work_project-6E7781?style=flat-square&logo=lock&logoColor=white)<br/>
+<sub>Built for work, so the code and app are not public.</sub>
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
+<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" alt="Superstore Sales Performance Dashboard in Excel"/></a>
+</td>
+<td width="56%" valign="top">
+
+### Superstore Sales Performance Dashboard
+
+An interactive Excel dashboard of sales, profit and customer performance. The data is shaped with Power Query into a normalised model, measures are written in DAX with Power Pivot, and the layout was wireframed in PowerPoint first.
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+
+[Repository](https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard) · [Demo video](https://www.linkedin.com/posts/douglasboateng_dataanalytics-excel-dashboard-activity-7396159733004410880-FLKB)
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
+<a href="https://github.com/dougieboat/Product-Performance-Analysis"><img src="Assets/featured/product-performance.png" alt="Product Performance Analysis Power BI report: campaigns overview"/></a>
+</td>
+<td width="56%" valign="top">
+
+### Product Performance Analysis (MVP)
+
+A Power BI report on how a campaigns product performs across revenue, entries, clients and campaigns: participation funnel (valid and invalid entries, win rate), reward payouts (disbursed and pending) and regional demographics. Built on confidential company data.
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+[Repository](https://github.com/dougieboat/Product-Performance-Analysis)
+
+</td>
+</tr>
 </table>
-</div>
 
---------------------------------------
-<!-- Quote -->
+**More projects:** [South American Celebrities](https://github.com/dougieboat/South-American-Celebrities) (MySQL, Power BI) · [Chocolate Bar Ratings](https://github.com/dougieboat/Chocolate-Bar-Ratings-Report) (Power BI) · [UK Bank Customers Analysis](https://github.com/dougieboat/UK-Bank-Customers-Analysis) (Power BI)
+
+## Tech stack
+
+<table>
+<tr>
+<td width="190"><b>Analysis and BI</b></td>
+<td>
+<img src="Assets/excel-logo.png" title="Excel" alt="Excel" width="40" height="40"/>&nbsp;
+<img src="https://cdn-icons-png.flaticon.com/512/5968/5968557.png" title="Google Sheets" alt="Google Sheets" width="40" height="40"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" title="Power BI" alt="Power BI" width="40" height="40"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Microsoft_Office_PowerPoint_%282025%E2%80%93present%29.svg" title="PowerPoint" alt="PowerPoint" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="40" height="40"/>
+</td>
+</tr>
+<tr>
+<td><b>Data and programming</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/ffffff"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="pandas" alt="pandas" width="40" height="40"/></picture>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" title="NumPy" alt="NumPy" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="Jupyter" width="40" height="40"/>
+</td>
+</tr>
+<tr>
+<td><b>Machine learning and apps</b></td>
+<td>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" title="scikit-learn" alt="scikit-learn" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" title="Matplotlib" alt="Matplotlib" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" title="Streamlit" alt="Streamlit" width="40" height="40"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40"/></picture>
+</td>
+</tr>
+</table>
+
+## GitHub activity
+
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dougieboat&theme=dark&background=0D1117&border=30363D&ring=A2AEEB&fire=5B6EE1&currStreakLabel=A2AEEB&hide_border=false"/>
+  <img src="https://streak-stats.demolab.com/?user=dougieboat&theme=default&ring=5B6EE1&fire=5B6EE1&currStreakLabel=5B6EE1&border=D0D7DE" alt="GitHub contribution streak for dougieboat"/>
+</picture>
 </div>
-  
-  
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=A2AEEB&height=70&section=footer"/>
 
- 
-<!--
-**dougieboat/dougieboat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:A2AEEB&height=90&section=footer" alt=""/>
