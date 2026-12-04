@@ -10,7 +10,7 @@
 
 ## About me
 
-<img align="right" src="Assets/avatar.svg" width="340" alt="Animated avatar of Douglas: he rises from an indigo shadow, waves, and opens a briefcase that becomes a dashboard"/>
+<img align="right" src="Assets/douglas-avatar-dashboard.webp" width="340" alt="Animated avatar of Douglas in a navy suit: he walks in with a briefcase, waves, opens it, and the scene becomes a data dashboard"/>
 
 I am a Data Analyst who turns messy data into clear, decision-ready insight. I work across **Excel, Google Sheets, Power BI, SQL** and **Python**, and I design reports in **Figma** and **PowerPoint** before I build them.
 
