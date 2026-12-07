@@ -66,6 +66,26 @@ A reconciliation app that matches expected obligations to confirmed payments acr
 </tr>
 <tr>
 <td width="44%" valign="top">
+<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
+</td>
+<td width="56%" valign="top">
+
+### Bank Fixed Deposit Prediction
+
+Scores bank clients before a marketing call so the call centre rings the clients most likely to take a fixed deposit first. End-to-end: cleaning, leakage checks, Naive Bayes against tuned XGBoost, a deployed app, a report and a slide deck.
+
+- Calling the top **20%** of the list reaches **53%** of subscribers
+- **PR-AUC 0.39** against **0.12** for random calling
+- Expected **1,072** subscribers against **1,058** actual
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[**Live app**](https://bank-fixed-deposit-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction) · [Report (PDF)](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
 <a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" alt="Superstore Sales Performance Dashboard in Excel"/></a>
 </td>
 <td width="56%" valign="top">
