@@ -29,6 +29,26 @@ I am a Data Analyst who turns messy data into clear, decision-ready insight. I w
 <table>
 <tr>
 <td width="44%" valign="top">
+<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
+</td>
+<td width="56%" valign="top">
+
+### Bank Fixed Deposit Prediction
+
+Scores bank clients before a marketing call so the call centre rings the clients most likely to take a fixed deposit first. End-to-end: cleaning, leakage checks, Naive Bayes against tuned XGBoost, a deployed app, a report and a slide deck.
+
+- Calling the top **20%** of the list reaches **53%** of subscribers
+- **PR-AUC 0.39** against **0.12** for random calling
+- Expected **1,072** subscribers against **1,058** actual
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+[**Live app**](https://bank-fixed-deposit-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction) · [Report (PDF)](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="44%" valign="top">
 <a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="Assets/featured/moto-insurance.png" alt="Moto Insurance Claim Predictor app: portfolio forecast metrics and charts"/></a>
 </td>
 <td width="56%" valign="top">
@@ -66,26 +86,6 @@ A reconciliation app that matches expected obligations to confirmed payments acr
 </tr>
 <tr>
 <td width="44%" valign="top">
-<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
-</td>
-<td width="56%" valign="top">
-
-### Bank Fixed Deposit Prediction
-
-Scores bank clients before a marketing call so the call centre rings the clients most likely to take a fixed deposit first. End-to-end: cleaning, leakage checks, Naive Bayes against tuned XGBoost, a deployed app, a report and a slide deck.
-
-- Calling the top **20%** of the list reaches **53%** of subscribers
-- **PR-AUC 0.39** against **0.12** for random calling
-- Expected **1,072** subscribers against **1,058** actual
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-[**Live app**](https://bank-fixed-deposit-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction) · [Report (PDF)](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf)
-
-</td>
-</tr>
-<tr>
-<td width="44%" valign="top">
 <a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" alt="Superstore Sales Performance Dashboard in Excel"/></a>
 </td>
 <td width="56%" valign="top">
@@ -102,23 +102,21 @@ An interactive Excel dashboard of sales, profit and customer performance. The da
 </tr>
 <tr>
 <td width="44%" valign="top">
-<a href="https://github.com/dougieboat/Product-Performance-Analysis"><img src="Assets/featured/product-performance.png" alt="Product Performance Analysis Power BI report: campaigns overview"/></a>
+<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="Assets/featured/south-american-celebrities.png" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
 </td>
 <td width="56%" valign="top">
 
-### Product Performance Analysis (MVP)
+### South American Celebrities
 
-A Power BI report on how a campaigns product performs across revenue, entries, clients and campaigns: participation funnel (valid and invalid entries, win rate), reward payouts (disbursed and pending) and regional demographics. Built on confidential company data.
+An analytical report on South American singers and actors, built on a relational database I designed and populated in MySQL. SQL scripts handle the tables, joins and aggregations, and a Power BI report shows net worth, awards, professions and social impact by country, with Colombia leading on both celebrity count and contributions.
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
 
-[Repository](https://github.com/dougieboat/Product-Performance-Analysis)
+[Repository](https://github.com/dougieboat/South-American-Celebrities) · [SQL script](https://github.com/dougieboat/South-American-Celebrities/blob/main/SQL-Script.sql)
 
 </td>
 </tr>
 </table>
-
-**More projects:** [South American Celebrities](https://github.com/dougieboat/South-American-Celebrities) (MySQL, Power BI) · [Chocolate Bar Ratings](https://github.com/dougieboat/Chocolate-Bar-Ratings-Report) (Power BI) · [UK Bank Customers Analysis](https://github.com/dougieboat/UK-Bank-Customers-Analysis) (Power BI)
 
 ## Tech stack
 
