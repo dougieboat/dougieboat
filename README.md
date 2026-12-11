@@ -45,8 +45,8 @@ Scores bank clients before a marketing call so the call centre rings the clients
 - Expected **1,072** subscribers against **1,058** actual
 
 <a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
-<a href="https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
+<a href="https://github.com/dougieboat/bank-fixed-deposit-prediction"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/bank-fixed-deposit-prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
 
 </td>
 </tr>
@@ -66,8 +66,8 @@ Predicts which vehicle insurance customers will claim within three months and fo
 - Forecast **311** claims against **291** actual
 
 <a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
-<a href="https://github.com/dougieboat/Moto-Insurance-Claim-Predictor"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://github.com/dougieboat/Moto-Insurance-Claim-Predictor/blob/main/docs/AutoInland_Claims_Prediction_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
+<a href="https://github.com/dougieboat/moto-insurance-claim-prediction"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/moto-insurance-claim-prediction/blob/main/docs/AutoInland_Claims_Prediction_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
 
 </td>
 </tr>
@@ -94,11 +94,11 @@ A reconciliation app that matches expected obligations to confirmed payments acr
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
 
-<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" width="100%" alt="Superstore Sales Performance Dashboard in Excel"/></a>
+<a href="https://github.com/dougieboat/superstore-sales-performance-dashboard"><img src="Assets/featured/superstore.png" width="100%" alt="Superstore Sales Performance Dashboard in Excel"/></a>
 
 An interactive Excel dashboard of sales, profit and customer performance. The data is shaped with Power Query into a normalised model, measures are written in DAX with Power Pivot, and the layout was wireframed in PowerPoint first.
 
-<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/superstore-sales-performance-dashboard"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
 <a href="https://www.linkedin.com/posts/douglasboateng_dataanalytics-excel-dashboard-activity-7396159733004410880-FLKB"><img src="https://img.shields.io/badge/Demo_video-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Demo video"/></a>
 
 </td>
@@ -110,12 +110,12 @@ An interactive Excel dashboard of sales, profit and customer performance. The da
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
 
-<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="Assets/featured/south-american-celebrities.png" width="100%" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
+<a href="https://github.com/dougieboat/south-american-celebrities"><img src="Assets/featured/south-american-celebrities.png" width="100%" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
 
 An analytical report on South American singers and actors, built on a relational database I designed and populated in MySQL. SQL scripts handle the tables, joins and aggregations, and a Power BI report shows net worth, awards, professions and social impact by country, with Colombia leading on both celebrity count and contributions.
 
-<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
-<a href="https://github.com/dougieboat/South-American-Celebrities/blob/main/SQL-Script.sql"><img src="https://img.shields.io/badge/SQL_script-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL script"/></a>
+<a href="https://github.com/dougieboat/south-american-celebrities"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/south-american-celebrities/blob/main/SQL-Script.sql"><img src="https://img.shields.io/badge/SQL_script-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL script"/></a>
 
 </td>
 </tr>
