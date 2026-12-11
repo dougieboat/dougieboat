@@ -176,8 +176,6 @@ An analytical report on South American singers and actors, built on a relational
   <img src="https://dougieboat-quotes.vercel.app/api/quote?theme=light" alt="A rotating quote about data, growth, faith and grit"/>
 </picture>
 </a>
-<br/>
-<sub>A new quote every 10 minutes and on every refresh. <a href="https://github.com/dougieboat/quote-card">Use it in your own README</a>.</sub>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:A2AEEB&height=90&section=footer" alt=""/>
