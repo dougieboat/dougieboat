@@ -28,9 +28,13 @@ I am a Data Analyst who turns messy data into clear, decision-ready insight. I w
 
 ## Featured projects
 
-### Bank Fixed Deposit Prediction
+<table>
+<tr>
+<td>
 
 <a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" width="100%" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
+
+### Bank Fixed Deposit Prediction
 
 Scores bank clients before a marketing call so the call centre rings the clients most likely to take a fixed deposit first. End-to-end: cleaning, leakage checks, Naive Bayes against tuned XGBoost, a deployed app, a report and a slide deck.
 
@@ -40,13 +44,18 @@ Scores bank clients before a marketing call so the call centre rings the clients
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-[**Live app**](https://bank-fixed-deposit-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction) · [Report (PDF)](https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf)
+<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
+<a href="https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction/blob/main/docs/Bank_Fixed_Deposit_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
 
-<br/>
-
-### Moto Insurance Claim Predictor
+</td>
+</tr>
+<tr>
+<td>
 
 <a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="Assets/featured/moto-insurance.png" width="100%" alt="Moto Insurance Claim Predictor app: portfolio forecast metrics and charts"/></a>
+
+### Moto Insurance Claim Predictor
 
 Predicts which vehicle insurance customers will claim within three months and forecasts claim volumes for staff and cash planning. End-to-end: cleaning, group-aware validation, calibrated gradient boosting, and a deployed app.
 
@@ -56,13 +65,18 @@ Predicts which vehicle insurance customers will claim within three months and fo
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-[**Live app**](https://moto-insurance-claim-predictor.streamlit.app) · [Repository](https://github.com/dougieboat/Moto-Insurance-Claim-Predictor) · [Report (PDF)](https://github.com/dougieboat/Moto-Insurance-Claim-Predictor/blob/main/docs/AutoInland_Claims_Prediction_Report.pdf)
+<a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
+<a href="https://github.com/dougieboat/Moto-Insurance-Claim-Predictor"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/Moto-Insurance-Claim-Predictor/blob/main/docs/AutoInland_Claims_Prediction_Report.pdf"><img src="https://img.shields.io/badge/PDF_report-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Report (PDF)"/></a>
 
-<br/>
-
-### Reconciliation Workbench
+</td>
+</tr>
+<tr>
+<td>
 
 <img src="Assets/featured/reconciliation-workbench.png" width="100%" alt="Reconciliation Workbench: obligations, requests and payments flowing into a matching engine"/>
+
+### Reconciliation Workbench
 
 A reconciliation app that matches expected obligations to confirmed payments across two to five datasets. It brings sources in through connectors, applies evidence rules, routes unmatched items to an exceptions queue, and keeps full lineage with audit-ready exports.
 
@@ -71,62 +85,77 @@ A reconciliation app that matches expected obligations to confirmed payments acr
 ![Private repository](https://img.shields.io/badge/Private_repository-work_project-6E7781?style=flat-square&logo=lock&logoColor=white)<br/>
 <sub>Built for work, so the code and app are not public.</sub>
 
-<br/>
-
-### Superstore Sales Performance Dashboard
+</td>
+</tr>
+<tr>
+<td>
 
 <a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" width="100%" alt="Superstore Sales Performance Dashboard in Excel"/></a>
+
+### Superstore Sales Performance Dashboard
 
 An interactive Excel dashboard of sales, profit and customer performance. The data is shaped with Power Query into a normalised model, measures are written in DAX with Power Pivot, and the layout was wireframed in PowerPoint first.
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
 
-[Repository](https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard) · [Demo video](https://www.linkedin.com/posts/douglasboateng_dataanalytics-excel-dashboard-activity-7396159733004410880-FLKB)
+<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://www.linkedin.com/posts/douglasboateng_dataanalytics-excel-dashboard-activity-7396159733004410880-FLKB"><img src="https://img.shields.io/badge/Demo_video-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Demo video"/></a>
 
-<br/>
-
-### South American Celebrities
+</td>
+</tr>
+<tr>
+<td>
 
 <a href="https://github.com/dougieboat/South-American-Celebrities"><img src="Assets/featured/south-american-celebrities.png" width="100%" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
+
+### South American Celebrities
 
 An analytical report on South American singers and actors, built on a relational database I designed and populated in MySQL. SQL scripts handle the tables, joins and aggregations, and a Power BI report shows net worth, awards, professions and social impact by country, with Colombia leading on both celebrity count and contributions.
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
 
-[Repository](https://github.com/dougieboat/South-American-Celebrities) · [SQL script](https://github.com/dougieboat/South-American-Celebrities/blob/main/SQL-Script.sql)
+<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
+<a href="https://github.com/dougieboat/South-American-Celebrities/blob/main/SQL-Script.sql"><img src="https://img.shields.io/badge/SQL_script-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL script"/></a>
+
+</td>
+</tr>
+</table>
 
 ## Tech stack
 
-**Analysis and BI**
-
-<p>
+<table>
+<tr>
+<td><b>Analysis and BI</b></td>
+<td>
 <img src="Assets/excel-logo.png" title="Excel" alt="Excel" width="40" height="40"/>&nbsp;
 <img src="https://cdn-icons-png.flaticon.com/512/5968/5968557.png" title="Google Sheets" alt="Google Sheets" width="40" height="40"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" title="Power BI" alt="Power BI" width="40" height="40"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Microsoft_Office_PowerPoint_%282025%E2%80%93present%29.svg" title="PowerPoint" alt="PowerPoint" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="40" height="40"/>
-</p>
-
-**Data and programming**
-
-<p>
+</td>
+</tr>
+<tr>
+<td><b>Data and programming</b></td>
+<td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/ffffff"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="pandas" alt="pandas" width="40" height="40"/></picture>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" title="NumPy" alt="NumPy" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="Jupyter" width="40" height="40"/>
-</p>
-
-**Machine learning and apps**
-
-<p>
+</td>
+</tr>
+<tr>
+<td><b>Machine learning and apps</b></td>
+<td>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" title="scikit-learn" alt="scikit-learn" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" title="Matplotlib" alt="Matplotlib" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" title="Streamlit" alt="Streamlit" width="40" height="40"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff"/><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40"/></picture>
-</p>
+</td>
+</tr>
+</table>
 
 ## GitHub activity
 
