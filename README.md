@@ -32,17 +32,17 @@ I am a Data Analyst who turns messy data into clear, decision-ready insight. I w
 <tr>
 <td>
 
-<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" width="100%" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
-
 ### Bank Fixed Deposit Prediction
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+<a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="Assets/featured/bank-fixed-deposit.png" width="100%" alt="Bank Fixed Deposit Predictor app: who should the bank call first"/></a>
 
 Scores bank clients before a marketing call so the call centre rings the clients most likely to take a fixed deposit first. End-to-end: cleaning, leakage checks, Naive Bayes against tuned XGBoost, a deployed app, a report and a slide deck.
 
 - Calling the top **20%** of the list reaches **53%** of subscribers
 - **PR-AUC 0.39** against **0.12** for random calling
 - Expected **1,072** subscribers against **1,058** actual
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 <a href="https://bank-fixed-deposit-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
 <a href="https://github.com/dougieboat/Bank-Fixed-Deposit-Prediction"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
@@ -53,17 +53,17 @@ Scores bank clients before a marketing call so the call centre rings the clients
 <tr>
 <td>
 
-<a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="Assets/featured/moto-insurance.png" width="100%" alt="Moto Insurance Claim Predictor app: portfolio forecast metrics and charts"/></a>
-
 ### Moto Insurance Claim Predictor
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+<a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="Assets/featured/moto-insurance.png" width="100%" alt="Moto Insurance Claim Predictor app: portfolio forecast metrics and charts"/></a>
 
 Predicts which vehicle insurance customers will claim within three months and forecasts claim volumes for staff and cash planning. End-to-end: cleaning, group-aware validation, calibrated gradient boosting, and a deployed app.
 
 - **ROC-AUC 0.83** on policies the model never saw
 - The riskiest **30%** of scores hold **75%** of claims
 - Forecast **311** claims against **291** actual
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 <a href="https://moto-insurance-claim-predictor.streamlit.app"><img src="https://img.shields.io/badge/Live_app-0E8A5F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live app"/></a>
 <a href="https://github.com/dougieboat/Moto-Insurance-Claim-Predictor"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
@@ -74,13 +74,13 @@ Predicts which vehicle insurance customers will claim within three months and fo
 <tr>
 <td>
 
-<img src="Assets/featured/reconciliation-workbench.png" width="100%" alt="Reconciliation Workbench: obligations, requests and payments flowing into a matching engine"/>
-
 ### Reconciliation Workbench
 
-A reconciliation app that matches expected obligations to confirmed payments across two to five datasets. It brings sources in through connectors, applies evidence rules, routes unmatched items to an exceptions queue, and keeps full lineage with audit-ready exports.
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+<img src="Assets/featured/reconciliation-workbench.png" width="100%" alt="Reconciliation Workbench: four linked sources, expected against confirmed totals, an exceptions queue and payment outcomes"/>
+
+A reconciliation app that matches expected obligations to confirmed payments across two to five datasets. It brings sources in through connectors, applies evidence rules, routes unmatched items to an exceptions queue, and keeps full lineage with audit-ready exports.
 
 ![Private repository](https://img.shields.io/badge/Private_repository-work_project-6E7781?style=flat-square&logo=lock&logoColor=white)<br/>
 <sub>Built for work, so the code and app are not public.</sub>
@@ -90,13 +90,13 @@ A reconciliation app that matches expected obligations to confirmed payments acr
 <tr>
 <td>
 
-<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" width="100%" alt="Superstore Sales Performance Dashboard in Excel"/></a>
-
 ### Superstore Sales Performance Dashboard
 
-An interactive Excel dashboard of sales, profit and customer performance. The data is shaped with Power Query into a normalised model, measures are written in DAX with Power Pivot, and the layout was wireframed in PowerPoint first.
-
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black) ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+
+<a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="Assets/featured/superstore.png" width="100%" alt="Superstore Sales Performance Dashboard in Excel"/></a>
+
+An interactive Excel dashboard of sales, profit and customer performance. The data is shaped with Power Query into a normalised model, measures are written in DAX with Power Pivot, and the layout was wireframed in PowerPoint first.
 
 <a href="https://github.com/dougieboat/Superstore-Sales-Performance-Dashboard"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
 <a href="https://www.linkedin.com/posts/douglasboateng_dataanalytics-excel-dashboard-activity-7396159733004410880-FLKB"><img src="https://img.shields.io/badge/Demo_video-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Demo video"/></a>
@@ -106,13 +106,13 @@ An interactive Excel dashboard of sales, profit and customer performance. The da
 <tr>
 <td>
 
-<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="Assets/featured/south-american-celebrities.png" width="100%" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
-
 ### South American Celebrities
 
-An analytical report on South American singers and actors, built on a relational database I designed and populated in MySQL. SQL scripts handle the tables, joins and aggregations, and a Power BI report shows net worth, awards, professions and social impact by country, with Colombia leading on both celebrity count and contributions.
-
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logoColor=black)
+
+<a href="https://github.com/dougieboat/South-American-Celebrities"><img src="Assets/featured/south-american-celebrities.png" width="100%" alt="South American Celebrities Power BI report: awards, impact and professions by country"/></a>
+
+An analytical report on South American singers and actors, built on a relational database I designed and populated in MySQL. SQL scripts handle the tables, joins and aggregations, and a Power BI report shows net worth, awards, professions and social impact by country, with Colombia leading on both celebrity count and contributions.
 
 <a href="https://github.com/dougieboat/South-American-Celebrities"><img src="https://img.shields.io/badge/Repository-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repository"/></a>
 <a href="https://github.com/dougieboat/South-American-Celebrities/blob/main/SQL-Script.sql"><img src="https://img.shields.io/badge/SQL_script-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL script"/></a>
