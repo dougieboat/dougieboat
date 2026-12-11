@@ -6,6 +6,7 @@
 <a href="mailto:dougieboat@gmail.com"><img src="https://img.shields.io/badge/Email-5B6EE1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://x.com/realhomebody"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://wa.me/datameister"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<img src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20views&color=5B6EE1&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -164,6 +165,19 @@ An analytical report on South American singers and actors, built on a relational
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dougieboat&theme=dark&background=0D1117&border=30363D&ring=A2AEEB&fire=5B6EE1&currStreakLabel=A2AEEB&hide_border=false"/>
   <img src="https://streak-stats.demolab.com/?user=dougieboat&theme=default&ring=5B6EE1&fire=5B6EE1&currStreakLabel=5B6EE1&border=D0D7DE" alt="GitHub contribution streak for dougieboat"/>
 </picture>
+</div>
+
+## Words I work by
+
+<div align="center">
+<a href="https://github.com/dougieboat/quote-card">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://dougieboat-quotes.vercel.app/api/quote?theme=dark"/>
+  <img src="https://dougieboat-quotes.vercel.app/api/quote?theme=light" alt="A rotating quote about data, growth, faith and grit"/>
+</picture>
+</a>
+<br/>
+<sub>A new quote every 10 minutes and on every refresh. <a href="https://github.com/dougieboat/quote-card">Use it in your own README</a>.</sub>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:A2AEEB&height=90&section=footer" alt=""/>
