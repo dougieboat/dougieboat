@@ -23,6 +23,8 @@ I am a Data Analyst who turns messy data into clear, decision-ready insight. I w
 - Build and deploy machine learning models as Streamlit apps
 - Turn the numbers into reports, decks and recommendations stakeholders can act on
 
+See my projects in more depth, with the story behind each one, on my **[portfolio website](https://dougieboat.github.io)**.
+
 
 ## Featured projects
 
