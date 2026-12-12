@@ -1,9 +1,9 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5B6EE1,100:A2AEEB&height=170&section=header&text=Douglas%20Boateng&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Business%20Intelligence%20%C2%B7%20Machine%20Learning&descAlignY=58&descSize=18" alt="Douglas Boateng, Data Analyst"/>
 
-<div align="center">
+<div align="right">
 
-<a href="https://dougieboat.github.io"><img src="https://img.shields.io/badge/Visit_my_website-5B6EE1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website"/></a>
-<img src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20visits&color=5B6EE1&style=for-the-badge" alt="Profile visits"/>
+<a href="https://dougieboat.github.io"><img height="28" src="https://img.shields.io/badge/Website-5B6EE1?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<img height="28" src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20visits&color=5B6EE1&style=flat-square" alt="Profile visits"/>
 
 </div>
 
