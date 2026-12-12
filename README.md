@@ -2,11 +2,8 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/douglasboateng"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:dougieboat@gmail.com"><img src="https://img.shields.io/badge/Email-5B6EE1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://x.com/realhomebody"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://wa.me/datameister"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-<img src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20views&color=5B6EE1&style=for-the-badge" alt="Profile views"/>
+<a href="https://dougieboat.github.io"><img src="https://img.shields.io/badge/Visit_my_website-5B6EE1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website"/></a>
+<img src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20visits&color=5B6EE1&style=for-the-badge" alt="Profile visits"/>
 
 </div>
 
