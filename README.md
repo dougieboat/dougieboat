@@ -2,7 +2,7 @@
 
 <div align="right">
 
-<a href="https://dougieboat.github.io"><img height="28" src="https://img.shields.io/badge/Website-5B6EE1?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://dougieboat.vercel.app"><img height="28" src="https://img.shields.io/badge/Website-5B6EE1?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
 <img height="28" src="https://komarev.com/ghpvc/?username=dougieboat&label=Profile%20visits&color=5B6EE1&style=flat-square" alt="Profile visits"/>
 
 </div>
@@ -23,7 +23,7 @@ I am a Data Analyst who turns messy data into clear, decision-ready insight. I w
 - Build and deploy machine learning models as Streamlit apps
 - Turn the numbers into reports, decks and recommendations stakeholders can act on
 
-See my projects in more depth, with the story behind each one, on my **[portfolio website](https://dougieboat.github.io)**.
+See my projects in more depth, with the story behind each one, on my **[portfolio website](https://dougieboat.vercel.app)**.
 
 
 ## Featured projects
